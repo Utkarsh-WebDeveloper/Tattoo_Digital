@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Remix Icon CSS */
+@import "remixicon/fonts/remixicon.css";
+
+
+
+/*esha karneh seh jo right hand side scrollbar heh bo remove ho jayega*/
+html, body {
+  overflow: hidden; /* native scrollbar remove */
+}
+
+
+/* Add your downloaded font */
+@font-face {
+  font-family: "SFMono-Regular";
+  src: url(".src/assets/fonts/SFMono-Regular.woff2") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SF-Pro-Display-Black";
+  src: url(".src/assets/fonts/SF-Pro-Display-Black.woff2") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SF-Pro-Display-Medium";
+  src: url(".src/assets/fonts/SF-Pro-Display-Medium.woff2") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SF-Pro-Display-Regular";
+  src: url(".src/assets/fonts/SF-Pro-Display-Regular.woff2") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Marquee Animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0) translateY(3px);
+  }
+  100% {
+    transform: translateX(-50%) translateY(3px);
+  }
+}
+
+
+@keyframes shine {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
